@@ -1,0 +1,17 @@
+p 118 toutes les lèvres sont faites pour le baiser; ces lèvres là aussi, mais elles avaient en plus un mission qui leur était propre : murmurer des paroles de bonheur. 
+p 129 l'homme est un etre complexe, pourquoi vouloir l'expliquer par la logique? ou bien par l'économie? ou par la physiologie? ... non je ne veux pas etre sauvé à n'importe quel prix ! 
+p 132 Pourquoi vous arrogez vous le droit de décider pour les autres ? C'est un droit redoutable et qui ne mène à rien de bon. Méfiez vous en ! Ce droit n'est donné à personne, pas meme au médecin ! 
+p 135 En la quittant, il songeait qu'il marchait entre deux éternités : d'un coté, la liste "non encore décédés" avec ses inévitables ratures; de l'autre l'exil éternel comme les étoiles, les galaxies.
+p157-159 Ephrem Pouddoiev : Un homme costaud, travailleur qui a un cancer/ pas de point fixe 
+toute la vie de Pouddoiev l'avait préparé à vivre, pas à mourir
+P163 tout ca se tenait, tout ca était valable tant que les gens n'avaient pas le cancer ou une autre maladie mortelle... il se remémorait la façon qu'avaient les vieux de mourir, dans leur coin : sans fanfaronnade, sans faire d'histoire, sans se vanter qu'ils ne mourraient pas, tous ils admettaient la mort paisiblement (préparer le partage entre enfant)
+p201 Careme Jeûne Pourquoi ? c'est parce quand on s'en met plein la bedaine, on peut plus se détacher de la terre ! De temps à autre, on a besoin de s'alléger. S'alléger pour avoir plus de lumière. A jeun, on se sent plus frais, n'as tu pas remarqué ça ? non je n'ai pas remarqué ca. 
+p251 Zoé / petit copain
+Cela signifiait t il qu'il fallait absolument se marier ? que le bonheur était dans le mariage ? les jeunes gens avec qui elle liait connaissance, dansait, sortait, affichait tous sans exceptions, l'intention de s'amuser. Entre eux, ils disaient :" je me marierais bien, mais en un ou deux soirs, je peux trouver toujours une amie. a quoi bon se marier ?" En effet, à quoi bon, puisque les femmes étaient devenues si accessibles ? C'était comme un marché lorsqu'il y a un grand arrivage. 
+p 362 de meme qu'une bicyclette, de meme qu'une roue, une fois lancée, ne peuvent demeurer stables que dans le mouvement et tombent dès qu'elles en sont privées. Ainsi en va t il du jeu entre un homme et une femme : une fois commencé, il ne peut subsister que s'il se développe. Or si aujourd'hui n'est pas en progrès sur hier, il n'y a plus de jeu. 
+p375 Il ne faut pas aller trop vite Oleg chéri. Sinon nous n'aurons pas de demain
+p387 contre la radio (perte de temps, retard culturel, paresse de l'esprit, entropie de l'ame)
+p410 Et c'est qu'elle avait raison ! Ce n'est pas le niveau de vie qui fait le bonheur des hommes mais bien la liaison des coeurs et notre point de vue sur notre vie. Or l'un et l'autre sont toujours en notre pouvoir, et l'homme est toujours heureux s'il le veut, et personne ne peut l'en empecher. 
+p514-515 surhomme de Hemingway : Ce n'était pas du tout ce que les femmes attendaient des hommes : ce qu'elles attendaient, c'était une tendresse attentionnée et un sentiment de sécurité. Quant à la femme, la confusion qui régnait sur ce sujet était encore plus grande. On avait fait de Carmen le plus féminine des femmes. On avait fait un modèle de féminité de la femme qui recherche activemen le plaisir. Mais ce n'était pas une vraie femme, c'était un homme travesti. 
+p520 plus un etre est fragile, plus il lui faut
+
